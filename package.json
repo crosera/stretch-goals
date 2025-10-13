@@ -8,8 +8,8 @@
     "build": "next build --turbopack",
     "start": "next start",
     "lint": "eslint .",
-    "test": "jest",
-    "test:watch": "jest --watch"
+    "test": "jest --config=jest.config.mjs",
+    "test:watch": "jest --config=jest.config.mjs --watch"
   },
   "dependencies": {
     "@types/xlsx": "^0.0.35",
