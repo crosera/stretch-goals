@@ -1,0 +1,22 @@
+{
+  "stretches": [
+    {
+      "name": "Shoulder Stretch",
+      "target_area": "Shoulders",
+      "difficulty": "Easy",
+      "duration": "30 seconds",
+      "description": "Stand straight and bring one arm across your chest, holding it with your other arm.",
+      "benefits": "Improves shoulder mobility, reduces stiffness",
+      "cautions": "Avoid if you have recent shoulder injury"
+    },
+    {
+      "name": "Hamstring Stretch",
+      "target_area": "Legs",
+      "difficulty": "Medium",
+      "duration": "45 seconds",
+      "description": "Sit on the floor with one leg extended, reach for your toes.",
+      "benefits": "Increases flexibility, prevents lower back pain",
+      "cautions": "Keep back straight, don't bounce"
+    }
+  ]
+}
