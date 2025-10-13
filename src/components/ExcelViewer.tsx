@@ -5,7 +5,6 @@ import { Stretch } from '@/types/stretch';
 import { loadGoogleSheetData, loadLocalExcelData } from '@/utils/data';
 import { StretchCard } from './stretches/StretchCard';
 import { StretchModal } from './stretches/StretchModal';
-import { ErrorAlert } from './ErrorAlert';
 
 export default function ExcelViewer() {
   const [stretches, setStretches] = useState<Stretch[]>([]);
