@@ -26,11 +26,8 @@ jobs:
     - name: Install dependencies
       run: npm ci
 
-    - name: Clean up old Jest configs
-      run: rm -f jest.config.js
-      
     - name: Run ESLint
       run: npm run lint
       
     - name: Run tests
-      run: NODE_OPTIONS=--experimental-vm-modules npm test
+      run: NODE_OPTIONS=\"--loader ts-node/esm\" npm test
